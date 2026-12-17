@@ -5,7 +5,7 @@ on:
   workflow_run:
     workflows:
       - "Build & Push API image"
-      - "Build & Push Web image"
+      - "Build & Push Web (frontend) image"
     branches:
       - main
     types:
